@@ -63,6 +63,13 @@ extends:
               - job: Build_${{ platform }}_${{ configuration }}
                 steps:
 
+                - task: UseDotNet@2
+                  displayName: Install .NET SDK from global.json
+                  inputs:
+                    packageType: sdk
+                    useGlobalJson: true
+                    workingDirectory: '$(Build.SourcesDirectory)'
+
                 - task: TouchdownBuildTask@5
                   displayName: Send and Download Localization Files for Artifacts
                   condition: ${{and(eq(parameters.EnableLocalization, 'true'), eq(parameters.UpdateLocalization, 'true'))}}
