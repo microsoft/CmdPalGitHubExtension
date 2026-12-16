@@ -80,6 +80,7 @@ extends:
                     localizationTarget: true
                     appendRelativeDir: true
                     teamId: '123893'
+                    serviceTreeId: $(TouchdownServiceTreeId)
                     authType: 'FederatedIdentityTDBuild'
                     FederatedIdentityTDBuildServiceConnection: 'CmdPalExtensionsTdBuildConnection'
                     pseudoSetting: 'Included'
@@ -92,6 +93,7 @@ extends:
                     resourceFilePath: |
                       **\en-US\*.resw
                     teamId: '123893'
+                    serviceTreeId: $(TouchdownServiceTreeId)
                     authType: 'FederatedIdentityTDBuild'
                     FederatedIdentityTDBuildServiceConnection: 'CmdPalExtensionsTdBuildConnection'
                     appendRelativeDir: true
